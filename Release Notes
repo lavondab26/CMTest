@@ -3,11 +3,11 @@
 **Release Date:** 2026-12-11
 **Author/Release Lead:** [Name/Role]
 **Git Tag / Commit:** `[vX.Y.Z-release]` | `[Commit Hash]`
-**Classification / Portion Marks:** [UNCLASSIFIED or CUI//NOFORN as applicable]
+**Classification / Portion Marks:** [ CUI ]
 
 ---
 
-## 📌 BLUF (Bottom Line Up Front)
+## 📌 BLUF (This release patches three critical security vulnerabilities, introduces the new automated mission-planning dashboard, and optimizes API database queries for faster response times.)
 <!-- Provide a 2-3 sentence executive summary of what this release accomplishes (e.g., "This release patches three critical security vulnerabilities, introduces the new automated mission-planning dashboard, and optimizes API database queries for faster response times.") -->
 
 ---
@@ -15,16 +15,16 @@
 ## 🛠️ What's New
 
 ### ✨ Added
-- **[Feature Name]:** [Brief description of the new capability added to the system.]
-- **[Feature Name]:** [Brief description of the new capability added to the system.]
+- **[Teddy Bear 1]:** [A plush animal for decorations with a blue light.]
+- **[Teddy Bear 2]:** [A plush animal for decorations with a green light.]
 
 ### 🔧 Changed
-- **[Component/Process]:** [Describe updates or performance improvements made to existing features.]
-- **[Component/Process]:** [Describe updates or performance improvements made to existing features.]
+- **[BLUE]:** [Allows room to illuminate in blue.]
+- **[GREEN]:** [Allows room to illuminate in green.]
 
 ### 🩹 Fixed
-- **[Issue ID/Ticket]:** Resolved a bug where [describe the bug and how it was fixed].
-- **[Issue ID/Ticket]:** Corrected [describe the bug and how it was fixed].
+- **[MINT 2]:** Resolved a bug where [the light blinks 3 times instead of 2].
+- **[MINT 3]:** Corrected [The bug was the result of a faulty battery. Changed the battery and the issue was resolved.].
 
 ### 🔒 Security Patches
 - **[CVE-ID / Advisory]:** Patched a vulnerability relating to [brief description of security remediation].
