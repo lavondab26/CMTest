@@ -1,0 +1,54 @@
+# 🚀 Release Notes: [Version X.Y.Z]
+
+**Release Date:** 2026-12-11
+**Author/Release Lead:** [Name/Role]
+**Git Tag / Commit:** `[vX.Y.Z-release]` | `[Commit Hash]`
+**Classification / Portion Marks:** [UNCLASSIFIED or CUI//NOFORN as applicable]
+
+---
+
+## 📌 BLUF (Bottom Line Up Front)
+<!-- Provide a 2-3 sentence executive summary of what this release accomplishes (e.g., "This release patches three critical security vulnerabilities, introduces the new automated mission-planning dashboard, and optimizes API database queries for faster response times.") -->
+
+---
+
+## 🛠️ What's New
+
+### ✨ Added
+- **[Feature Name]:** [Brief description of the new capability added to the system.]
+- **[Feature Name]:** [Brief description of the new capability added to the system.]
+
+### 🔧 Changed
+- **[Component/Process]:** [Describe updates or performance improvements made to existing features.]
+- **[Component/Process]:** [Describe updates or performance improvements made to existing features.]
+
+### 🩹 Fixed
+- **[Issue ID/Ticket]:** Resolved a bug where [describe the bug and how it was fixed].
+- **[Issue ID/Ticket]:** Corrected [describe the bug and how it was fixed].
+
+### 🔒 Security Patches
+- **[CVE-ID / Advisory]:** Patched a vulnerability relating to [brief description of security remediation].
+
+---
+
+## ⚠️ Known Issues & Limitations
+<!-- List any unresolved bugs or operational limitations introduced or remaining in this release, along with planned workarounds or target fix versions. -->
+
+| Issue ID | Description | Workaround | Target Fix |
+|---|---|---|---|
+| **[BUG-001]** | [E.g., High-resolution satellite maps fail to load on mobile browsers.] | [Use desktop Chrome or Firefox.] | v1.1.0 |
+| **[BUG-002]** | [E.g., Batch CSV export times out on datasets larger than 50,000 rows.] | [Limit filter criteria to under 10,000 records.] | v1.1.0 |
+
+---
+
+## 🚀 Deployment & Installation Instructions
+
+### 📋 Prerequisites
+- **Minimum Environment Version:** [e.g., Node.js v18+, Python 3.10+, Docker v20+]
+- **Configuration Changes:** [Specify if any new environment variables (`.env`) or database migrations are required.]
+
+### 💻 Step-by-Step Deployment
+1. **Pull the latest release code:**
+   ```bash
+   git fetch --tags
+   git checkout tags/vX.Y.Z
